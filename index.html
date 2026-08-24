@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clay Book Store</title>
+    <meta
+      name="description"
+      content="Clay Book Store is a warm independent bookstore concept with curated reads, handmade details, and cozy community events."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Clay Book Store home">
+        <span class="brand-mark">C</span>
+        <span>Clay Book Store</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#collections">Collections</a>
+        <a href="#picks">Staff picks</a>
+        <a href="#events">Events</a>
+      </nav>
+      <a class="header-action" href="#visit">Visit</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Independent books, tactile goods, slow afternoons</p>
+          <h1 id="hero-title">A bookstore shaped by warm clay, quiet corners, and curious readers.</h1>
+          <p class="hero-text">
+            Browse hand-selected fiction, design books, poetry, and children’s favorites in a shop made for lingering.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#picks">Browse picks</a>
+            <a class="button secondary" href="#events">See events</a>
+          </div>
+        </div>
+        <div class="hero-scene" aria-label="Decorative clay bookstore display">
+          <div class="shelf shelf-top">
+            <span class="book tall rust"></span>
+            <span class="book medium sage"></span>
+            <span class="book short ink"></span>
+            <span class="book tall ochre"></span>
+            <span class="vase"></span>
+          </div>
+          <div class="arch-card">
+            <p>New arrivals</p>
+            <strong>Small Press Week</strong>
+            <span>28 new titles</span>
+          </div>
+          <div class="shelf shelf-bottom">
+            <span class="book medium clay"></span>
+            <span class="book tall cream"></span>
+            <span class="book short rust"></span>
+            <span class="book medium sage"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats" aria-label="Store highlights">
+        <div><strong>1,800+</strong><span>Curated titles</span></div>
+        <div><strong>36</strong><span>Monthly events</span></div>
+        <div><strong>12</strong><span>Local makers</span></div>
+      </section>
+
+      <section class="section" id="collections">
+        <div class="section-heading">
+          <p class="eyebrow">Collections</p>
+          <h2>Built for every kind of browsing mood.</h2>
+        </div>
+        <div class="collection-grid">
+          <article class="collection-card fiction">
+            <span>01</span>
+            <h3>Modern Fiction</h3>
+            <p>Sharp novels, lyrical debuts, and page-turners with a pulse.</p>
+          </article>
+          <article class="collection-card design">
+            <span>02</span>
+            <h3>Art & Design</h3>
+            <p>Beautiful books for homes, studios, classrooms, and coffee tables.</p>
+          </article>
+          <article class="collection-card kids">
+            <span>03</span>
+            <h3>Young Readers</h3>
+            <p>Picture books, early readers, and stories that earn repeat readings.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section picks-section" id="picks">
+        <div class="section-heading inline">
+          <div>
+            <p class="eyebrow">Staff picks</p>
+            <h2>Fresh from the front table.</h2>
+          </div>
+          <div class="filters" aria-label="Filter books">
+            <button class="filter active" type="button" data-filter="all">All</button>
+            <button class="filter" type="button" data-filter="fiction">Fiction</button>
+            <button class="filter" type="button" data-filter="design">Design</button>
+            <button class="filter" type="button" data-filter="kids">Kids</button>
+          </div>
+        </div>
+        <div class="book-grid">
+          <article class="book-card" data-category="fiction">
+            <div class="cover rust-cover"><span>The Quiet Kiln</span></div>
+            <h3>The Quiet Kiln</h3>
+            <p>Marin Vale</p>
+            <strong>$24</strong>
+          </article>
+          <article class="book-card" data-category="design">
+            <div class="cover sage-cover"><span>Objects at Rest</span></div>
+            <h3>Objects at Rest</h3>
+            <p>Noah Sato</p>
+            <strong>$38</strong>
+          </article>
+          <article class="book-card" data-category="kids">
+            <div class="cover ochre-cover"><span>Milo Makes a Map</span></div>
+            <h3>Milo Makes a Map</h3>
+            <p>Etta Bloom</p>
+            <strong>$18</strong>
+          </article>
+          <article class="book-card" data-category="fiction">
+            <div class="cover ink-cover"><span>Notes From Room Six</span></div>
+            <h3>Notes From Room Six</h3>
+            <p>June Arlen</p>
+            <strong>$22</strong>
+          </article>
+        </div>
+      </section>
+
+      <section class="events" id="events">
+        <div>
+          <p class="eyebrow">In store</p>
+          <h2>Readings, workshops, and a little room for conversation.</h2>
+        </div>
+        <ul class="event-list">
+          <li><span>Thu</span><strong>Poetry night with local presses</strong><em>7:00 PM</em></li>
+          <li><span>Sat</span><strong>Clay bookmark workshop</strong><em>11:00 AM</em></li>
+          <li><span>Sun</span><strong>Children’s story circle</strong><em>10:30 AM</em></li>
+        </ul>
+      </section>
+
+      <section class="visit" id="visit">
+        <div>
+          <p class="eyebrow">Visit us</p>
+          <h2>Open daily on Maple & Third.</h2>
+          <p>Bring a list, bring a friend, or come empty-handed and let the shelves do their work.</p>
+        </div>
+        <form class="newsletter">
+          <label for="email">Get the weekly shelf note</label>
+          <div>
+            <input id="email" type="email" placeholder="reader@example.com" />
+            <button type="submit">Join</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Clay Book Store</p>
+      <p>Independent, tactile, and reader-first.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
